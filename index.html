@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StellaH Makeup Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet luxury, a beauty studio's thank-you card
+   IDEA: an editorial invitation card: logo, hairlines, generous air
+   PICTURE: small logo, then Stella's round portrait in a fine gold ring
+   COLOUR and TYPE: ivory, charcoal, logo gold; Jost throughout, matching the logo
+   LAYOUT: one centred column, 420px; cover + portrait, then full-width cards */
+:root{color-scheme:light;--bg:#faf7f2;--paper:#ffffff;--ink:#222120;--soft:#6e6860;--gold:#b5853a;--gold-d:#8a6428;--line:#e9e1d4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+main{max-width:420px;margin:0 auto;padding:0 22px 48px}
+a{color:inherit}
+.cap{font:500 11.5px/1.2 Jost,sans-serif;letter-spacing:.24em;color:var(--gold-d);text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.top{text-align:center;padding:34px 0 0}
+.top .lg{width:96px;height:auto;display:block;margin:0 auto}
+.ring{width:116px;height:116px;margin:22px auto 0;border-radius:50%;padding:4px;border:1px solid var(--gold)}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.top h1{font:300 30px/1.15 Jost,sans-serif;letter-spacing:.02em;margin:20px 0 8px}
+.top .role{margin:0;font-size:12px;font-weight:500;letter-spacing:.2em;color:var(--gold-d)}
+.top .meta{margin:8px 0 0;font-size:14px;color:var(--soft)}
+.rule{width:40px;height:1px;background:var(--gold);margin:24px auto 0}
+.thanks{margin:22px 0 22px;text-align:center;font:300 18px/1.4 Jost,sans-serif}
+</style>
+<header class="top">
+  <img class="lg" src="images/logo.png" alt="Stella H. Makeup Studio">
+  <div class="ring"><img src="images/avatar.jpg" alt="Stella Huang"></div>
+  <h1>Stella Huang</h1>
+  <p class="role">BRIDAL &amp; EVENT MAKEUP ARTIST</p>
+  <p class="meta">Dallas–Fort Worth, Texas</p>
+  <div class="rule"></div>
+</header>
+<p class="thanks">Thank you for letting me get you ready.</p>
+
+
+
+<style>
+.sec{margin-top:26px}
+.sec h2{font:500 12px/1.2 Jost,sans-serif;letter-spacing:.16em;color:var(--gold-d);margin:0 0 10px 6px}
+.btn{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:18px;background:var(--paper);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:17px;font-weight:500;margin-bottom:10px}
+.btn:active{transform:scale(.985)}
+.btn:focus-visible,.mini:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ic{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f4ede1}
+.ic svg{width:20px;height:20px;stroke:var(--gold-d);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn small{display:block;font-size:13px;font-weight:400;color:var(--soft)}
+.ar{margin-left:auto;color:var(--soft);font-size:20px}
+.primary{background:var(--ink);border-color:var(--ink);color:#fff;min-height:76px}
+.primary .ic{background:rgba(181,133,58,.25)}.primary .ic svg{stroke:#e2c48f}.primary small{color:#d9d4cb}.primary .ar{color:#fff}
+.pay{background:var(--paper);border:1px solid var(--line);border-radius:18px;margin-bottom:10px;overflow:hidden}
+.pay .btn{border:0;border-radius:0;margin:0;background:transparent}
+.row2{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:0 18px 14px 72px}
+.mini{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--gold);background:transparent;color:var(--gold-d);font:500 14px Jost,sans-serif;cursor:pointer}
+.mini.ok{background:var(--gold);color:#fff}
+.row2 span{font-size:14px;color:var(--soft)}
+details{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--gold-d)}
+summary::-webkit-details-marker{display:none}
+details[open] summary{color:var(--soft)}
+.qr{padding:4px 18px 18px;text-align:center}
+.qr img{width:200px;height:200px;border-radius:12px;display:block;margin:0 auto}
+.qr p{margin:8px 0 0;font-size:13px;color:var(--soft)}
+</style>
+<section class="sec" aria-label="Review">
+  <a class="btn primary" href="https://g.page/r/CTKB0Q6RpMwQEBM/review">
+    <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
+    <span>Leave a Google review<small>A minute of your time means the world</small></span><span class="ar">›</span>
+  </a>
+</section>
+
+<section class="sec" aria-labelledby="pay-h">
+  <h2 id="pay-h">PAY</h2>
+  <div class="pay">
+    <a class="btn" href="https://venmo.com/u/Stellahuang1031">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 5h4l2.5 10L16 5h3l-6 14H9z"/></svg></span>
+      <span>Pay with Venmo<small>@Stellahuang1031</small></span><span class="ar">›</span>
+    </a>
+    <details>
+      <summary>Show Venmo QR code</summary>
+      <div class="qr"><img src="images/venmo-qr.jpg" alt="Venmo QR code for @Stellahuang1031"><p>Scan with another phone's camera</p></div>
+    </details>
+  </div>
+  <div class="pay">
+    <a class="btn" href="https://enroll.zellepay.com/qr-codes?data=ewogICJuYW1lIiA6ICJTdGVsbGFIIE1ha2V1cCBTdHVkaW8gTExDIiwKICAidG9rZW4iIDogInN0ZWxsYWhtYWtldXBAZ21haWwuY29tIiwKICAiYWN0aW9uIiA6ICJwYXltZW50Igp9">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M6 6h12L6 18h12M12 3v3M12 18v3"/></svg></span>
+      <span>Pay with Zelle<small>StellaH Makeup Studio LLC</small></span><span class="ar">›</span>
+    </a>
+    <div class="row2">
+      <button class="mini" id="copyZelle" type="button">Copy email</button>
+      <span>stellahmakeup@gmail.com</span>
+    </div>
+    <details>
+      <summary>Show Zelle QR code</summary>
+      <div class="qr"><img src="images/zelle-qr.png" alt="Zelle QR code for StellaH Makeup Studio LLC"><p>Open your bank app → Zelle → Send → scan</p></div>
+    </details>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="more-h">
+  <h2 id="more-h">STAY IN TOUCH</h2>
+  <a class="btn" href="https://stellahuang.setmore.com">
+    <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span>
+    <span>Book your next appointment<small>Bridal, events and lessons</small></span><span class="ar">›</span>
+  </a>
+  <a class="btn" href="https://www.instagram.com/stellahmakeupstudio">
+    <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/></svg></span>
+    <span>Follow on Instagram<small>@stellahmakeupstudio</small></span><span class="ar">›</span>
+  </a>
+  <a class="btn" id="vcf" href="stellah-makeup.vcf">
+    <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg></span>
+    <span>Save my contact<small>Add Stella to your phone</small></span><span class="ar">›</span>
+  </a>
+</section>
+
+<style>
+footer{text-align:center;margin-top:48px}
+footer .rule{width:48px;height:1px;background:var(--gold);margin:0 auto 18px}
+footer .s{font:300 22px/1.2 Jost,sans-serif;letter-spacing:.04em;color:var(--ink)}
+footer p{margin:10px 0 0;font-size:13px;color:var(--soft)}
+</style>
+<footer>
+  <div class="rule"></div>
+  <div class="s">See you soon</div>
+  <p>StellaH Makeup Studio LLC</p>
+</footer>
+</main>
+
+<script>
+{
+const CONFIG = {
+  email: "stellahmakeup@gmail.com"
+};
+const btn = document.getElementById("copyZelle");
+btn.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(CONFIG.email); btn.textContent = "Copied"; btn.classList.add("ok"); }
+  catch (e) { btn.textContent = "Press and hold the email"; }
+  setTimeout(() => { btn.textContent = "Copy email"; btn.classList.remove("ok"); }, 2200);
+});
+
+}
+</script>
+</body>
+</html>
